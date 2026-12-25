@@ -1,16 +1,36 @@
-# React + Vite
+# SEBI Grade A Phase 1 (IT Stream) Study Guide
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Exam pattern
 
-Currently, two official plugins are available:
+| Paper | Questions | Marks | Duration | Minimum cut-off |
+|---|---|---|---|---|
+| Paper 1: General Aptitude | 80 | 100 | 60 minutes | 30% |
+| Paper 2: Information Technology | 50 | 100 | 40 minutes | 40% |
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Paper 1 has General Awareness, English, Quantitative Aptitude and Reasoning, each with 20 questions for 25 marks.
+- Paper 2 has negative marking of 1/4 of the marks assigned to a question.
+- The overall Phase 1 cut-off is 40%.
 
-## React Compiler
+## General Awareness
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. SEBI and securities market
+2. RBI and banking awareness
+3. Financial current affairs
+4. Economy and Economic Survey
+5. Union Budget
 
-## Expanding the ESLint configuration
+Also study regulatory bodies, financial institutions and national and international current affairs.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Quantitative Aptitude
+
+- **Must prepare:** data interpretation, simplification, number series, percentage, ratio and proportion, average, quadratic equations
+- **Important:** profit and loss, simple and compound interest, time and work, speed, time and distance, mixture and alligation, ages, number system
+- **Additional:** probability, permutation and combination, partnership, pipes and cisterns, mensuration, data sufficiency
+
+## Logical Reasoning
+
+Inequality and syllogism, blood relations and direction, coding-decoding, order and ranking, seating arrangements, floor and box puzzles, scheduling puzzles, alphanumeric series, input-output, data sufficiency and critical reasoning.
+
+## English Language
+
+Reading comprehension, subject-verb agreement, tenses, error detection, cloze test, fill in the blanks, para jumbles, prepositions and articles, vocabulary, sentence improvement, idioms and phrases, one-word substitution.
